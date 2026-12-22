@@ -1,32 +1,13 @@
 import { Link } from "react-router";
+import notfound from '../assets/404.gif';
 
 const NotFoundPage = () => {
     return (
-        <div className="hero min-h-screen bg-base-200 px-4">
-            <div className="hero-content text-center">
-                <div className="max-w-md">
-                    <div className="badge badge-primary badge-outline mb-4 font-semibold">
-                        404 Error
-                    </div>
-
-                    <h1 className="text-7xl font-extrabold tracking-tight text-primary">
-                        404
-                    </h1>
-
-                    <h2 className="mt-4 text-2xl font-bold text-base-content">
-                        Page not found
-                    </h2>
-
-                    <p className="py-4 text-base-content/70">
-                        Sorry, we couldn’t find the page you’re looking for. It might have
-                        been moved or deleted.
-                    </p>
-
-                    <div className="mt-2 flex flex-wrap justify-center gap-3">
-                        <Link href="/" className="btn btn-primary">
-                            Back to Home
-                        </Link>
-                    </div>
+        <div className="hero min-h-screen bg-base-200 px-4" style={{ backgroundImage: "url(https://cdn.dribbble.com/userupload/38641125/file/original-cfbf2ce8a91c09246520f22df5512a79.gif)", backgroundSize: 'cover', backgroundRepeat: "no-repeat" }}>
+            <div className="flex justify-center items-center">
+                <div>
+                    <h1 className="text-7xl font-extrabold text-shadow-lg text-shadow-red-500 text-blue-600 hover:translate-x-5 transition-all duration-500 hover:-translate-y-5 hover:rotate-6 ">Not Found!</h1>
+                    <div className="grid place-items-center hover:translate-x-24"><Link to="/" className="items-center"><button className="btn btn-primary btn-wide">Go Home</button></Link></div>
                 </div>
             </div>
         </div>

@@ -4,6 +4,7 @@ import MainLayout from './layouts/MainLayout';
 import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import Shows from './pages/Shows';
+import NotFoundPage from './pages/NotFoundPage';
 
 const router = createBrowserRouter([
   {
@@ -22,7 +23,7 @@ const router = createBrowserRouter([
   },
   {
     path: "*",
-    element: <div>404 not found</div>
+    element: <NotFoundPage></NotFoundPage>
   }
 ]);
 
