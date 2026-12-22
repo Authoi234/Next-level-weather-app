@@ -6,6 +6,8 @@ import { RouterProvider } from "react-router/dom";
 import Shows from './pages/Shows';
 import NotFoundPage from './pages/NotFoundPage';
 
+// Late due to exam's trial
+
 const router = createBrowserRouter([
   {
     path: "/",
