@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 
 const MainLayout = () => {
     return (
-        <div className="">
+        <div className="my-0 py-0">
             <Header />
             <div className="w-full flex justify-center items-center ">
                 <Outlet />
